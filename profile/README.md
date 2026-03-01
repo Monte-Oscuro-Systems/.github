@@ -4,7 +4,7 @@ Fully automated day-trading infrastructure for US equities.
 
 ---
 
-From market open to market close, Monte Oscuro watches, decides, and acts — scanning thousands of tickers in real time, fusing price action with AI-driven news sentiment, and executing trades with sub-second latency. Every decision is logged, every position is risk-managed, and every session is journaled for continuous improvement.
+From market open to market close, Monte Oscuro watches, decides, and acts; scanning thousands of tickers in real time, fusing price action with AI-driven news sentiment, and executing trades with sub-second latency. Every decision is logged, every position is risk-managed, and every session is journaled for continuous improvement.
 
 **What it does:**
 
